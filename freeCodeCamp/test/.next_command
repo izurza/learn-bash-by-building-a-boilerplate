@@ -174,3 +174,5 @@ __vsc_prompt_cmd_original
 ls --color=auto
 find
 find -name images
+ls --color=auto
+mv header.png client/assets/images/
