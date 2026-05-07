@@ -196,3 +196,5 @@ mv freeCodeCamp.svg client/assets/icons/
 __vsc_prompt_cmd_original
 find
 mkdir client/assets/fonts
+__vsc_prompt_cmd_original
+touch client/assets/fonts/roboto-bold.woff
