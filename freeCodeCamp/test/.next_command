@@ -77,3 +77,4 @@ clear
 __vsc_prompt_cmd_original
 mkadir website
 mkdir website
+ls --color=auto
