@@ -176,3 +176,5 @@ find
 find -name images
 ls --color=auto
 mv header.png client/assets/images/
+find
+find -name header.png
