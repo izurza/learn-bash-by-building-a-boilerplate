@@ -186,3 +186,5 @@ rmdir images/
 rm images/background.jpg
 rmdir images/
 ls --color=auto
+mkdir client/assets/iconsn
+mkdir client/assets/icons
