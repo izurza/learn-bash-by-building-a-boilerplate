@@ -200,3 +200,9 @@ __vsc_prompt_cmd_original
 touch client/assets/fonts/roboto-bold.woff
 __vsc_prompt_cmd_original
 touch client/assets/fonts/roboto-light.woff
+find -name fonts
+find -name client/assets/fonts
+find -wholename client/assets/fonts
+find -wholename client/assets/font
+find
+find client/assets/fonts
