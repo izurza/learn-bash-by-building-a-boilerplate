@@ -190,3 +190,4 @@ mkdir client/assets/iconsn
 mkdir client/assets/icons
 rmdir client/assets/iconsn
 mv CodeAlly.svg client/assets/icons/
+find
