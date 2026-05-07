@@ -183,3 +183,4 @@ __vsc_prompt_cmd_original
 mv images/footer.jpeg client/assets/images/
 find
 rmdir images/
+rm images/background.jpg
