@@ -100,3 +100,4 @@ ls --color=auto
 touch rooboto.font
 rm rooboto.font
 touch roboto.font
+touch lato.font
